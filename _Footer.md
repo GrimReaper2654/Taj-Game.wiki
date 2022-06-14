@@ -1,1 +1,1 @@
-Feel free to [email](tom.qiu@student.education.wa.edu.au) us if you have any concerns or queries or want to help make the Henry Game.
+Feel free to [contact](Contact Details) us if you have any concerns or queries or want to help make the Henry Game.
