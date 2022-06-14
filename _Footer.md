@@ -1,1 +1,1 @@
-Feel free to [contact](Contact Details) us if you have any concerns or queries or want to help make the Henry Game.
+Feel free to [contact](https://github.com/GrimReaper2654/Taj-Game/wiki/Contact-Details) us if you have any concerns or queries or want to help make the Henry Game.
